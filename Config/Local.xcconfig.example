@@ -1,0 +1,8 @@
+// Copy this file to Config/Local.xcconfig (git-ignored) and fill in your own values.
+
+// Your Apple team ID: Xcode → Settings → Accounts → your Apple ID. A free "Personal Team" works.
+// (It's the 10-character ID; `security find-identity -v -p codesigning` shows it after a first build.)
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Must be unique to you; free Apple IDs can't register an ID someone else already uses.
+APP_BUNDLE_ID = com.yourname.xiaomiclockset

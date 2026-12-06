@@ -1,0 +1,10 @@
+// Signing settings for both targets.
+//
+// These are neutral defaults so the project builds for the simulator out of the box.
+// To install on your own iPhone, copy Local.xcconfig.example to Local.xcconfig (git-ignored)
+// and fill in your team ID and a bundle ID of your own. See README.md, "Building it yourself".
+
+DEVELOPMENT_TEAM =
+APP_BUNDLE_ID = com.example.xiaomiclockset
+
+#include? "Local.xcconfig"
